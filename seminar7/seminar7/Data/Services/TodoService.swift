@@ -6,3 +6,7 @@
 //
 
 import Foundation
+
+protocol TodoService: Sendable {
+    func fetchTodos() async throws -> [TodoDTO]
+}

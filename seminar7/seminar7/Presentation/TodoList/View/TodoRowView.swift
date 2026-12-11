@@ -8,11 +8,23 @@
 import SwiftUI
 
 struct TodoRowView: View {
+    let todo: TodoItem
+
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        HStack {
+            Image(
+                systemName: todo.isCompleted
+                    ? "checkmark.circle.fill"
+                    : "circle"
+            )
+
+            Text(todo.title)
+        }
     }
 }
 
 #Preview {
-    TodoRowView()
+    TodoRowView(
+        todo: TodoItem(id: 1, title: "세미나 복습하기", isCompleted: true)
+    )
 }

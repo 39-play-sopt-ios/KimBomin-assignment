@@ -6,3 +6,9 @@
 //
 
 import Foundation
+
+struct TodoItem: Identifiable, Sendable {
+    let id: Int
+    let title: String
+    let isCompleted: Bool
+}

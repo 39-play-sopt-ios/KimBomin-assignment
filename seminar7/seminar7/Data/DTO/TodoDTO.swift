@@ -6,3 +6,9 @@
 //
 
 import Foundation
+
+struct TodoDTO: Sendable {
+    let id: Int
+    let title: String
+    let completed: Bool
+}
